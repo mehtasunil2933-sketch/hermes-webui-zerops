@@ -52,8 +52,8 @@ zerops:
       base: python@3.11
       os: ubuntu
       buildCommands:
-        - curl -fsSL https://github.com/nesquena/hermes-webui/archive/refs/tags/v0.52.113.tar.gz | tar xz
-        - mv hermes-webui-0.52.113 webui
+        - curl -fsSL https://github.com/nesquena/hermes-webui/archive/refs/tags/v0.52.757.tar.gz | tar xz
+        - mv hermes-webui-0.52.757 webui
         - rm -rf webui/tests webui/docs
       deployFiles:
         - webui
