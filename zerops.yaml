@@ -24,6 +24,8 @@ zerops:
         HERMES_WRITE_SAFE_ROOT: /mnt/vol/hermes
         API_SERVER_ENABLED: "true"
         API_SERVER_HOST: 0.0.0.0
+        HERMES_DASHBOARD_HOST: 0.0.0.0
+        HERMES_DASHBOARD_PORT: "9119"
         MALLOC_ARENA_MAX: "2"
         # Cloudflare R2 via rclone remote "r2" (endpoint + keys come from import envSecrets)
         RCLONE_CONFIG_R2_TYPE: s3
