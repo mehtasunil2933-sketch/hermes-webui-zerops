@@ -38,6 +38,8 @@ zerops:
       ports:
         - port: 8642
           httpSupport: true
+        - port: 9119
+          httpSupport: true
       crontab:
         - command: bash /var/www/scripts/backup.sh db
           timing: "30 * * * *"
